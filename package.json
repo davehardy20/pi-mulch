@@ -45,7 +45,7 @@
 		"@earendil-works/pi-coding-agent": "^0.74.0",
 		"@types/node": "^24.7.2",
 		"typescript": "^5.9.3",
-		"vitest": "^3.2.4"
+		"vitest": "4.1.12"
 	},
 	"pi": {
 		"extensions": [
