@@ -129,6 +129,11 @@ draft workflow.
 
 ## Build and test
 
+Use Node.js 22.19.0 or newer and `npm ci` for the committed dependency graph.
+The development SDK is qualified at 1.10.0 and Vitest at 4.1.12. A scoped
+minimatch override keeps the SDK dependency path on a patched release. Weekly
+dependency proposals require normal CI/review; they never merge automatically.
+
 ```bash
 npm run typecheck
 npm run test
