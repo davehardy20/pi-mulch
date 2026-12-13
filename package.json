@@ -46,7 +46,7 @@
 		"@types/node": "^24.7.2",
 		"typescript": "^5.9.3",
 		"vitest": "4.1.12",
-		"typebox": "1.3.27"
+		"typebox": "1.4.9"
 	},
 	"pi": {
 		"extensions": [
